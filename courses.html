@@ -1,60 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Courses - Morteza Alimi</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-    <script defer src="script.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>درس‌ها | دوره جامع بهینه‌سازی ترکیبیاتی</title>
+  <meta name="description" content="فهرست درس‌های الگوریتم و بهینه‌سازی ترکیبیاتی دکتر مرتضی علیمی.">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e131a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Vazirmatn-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
 </head>
-<body class="bg-light">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Morteza Alimi: Combinatorial Optimization Comprehensive Course</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
-                    <li class="nav-item"><a class="nav-link" href="notes.html">Lecture Notes</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    
-    <div class="container mt-5">
-        <h1 class="text-center">Available Courses</h1>
-        <table class="table table-striped mt-4">
-            <thead>
-                <tr>
-                    <th>Course Name</th>
-                    <th>Details</th>
-                </tr>
-            </thead>
-            <tbody id="course-list">
-                <!-- Courses will be inserted dynamically here -->
-            </tbody>
-        </table>
-        <a href="index.html" class="btn btn-secondary mt-4">Back to Home</a>
+<body data-page="courses">
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect class="bm-bg" width="40" height="40" rx="11"/>
+          <path class="bm-edge" d="M30 16 28 29 11 26"/>
+          <path class="bm-path" d="M11 26 19 12 30 16M19 12l9 17"/>
+          <circle class="bm-node" cx="11" cy="26" r="3"/><circle class="bm-node" cx="19" cy="12" r="3"/>
+          <circle class="bm-node" cx="30" cy="16" r="3"/><circle class="bm-node" cx="28" cy="29" r="3"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">بهینه‌سازی ترکیبیاتی</span>
+          <span class="brand-sub">دکتر مرتضی علیمی</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="منوی اصلی">
+        <a href="courses.html" aria-current="page">درس‌ها</a>
+        <a href="notes.html">جزوه‌ها</a>
+        <a href="contact.html">تماس</a>
+      </nav>
     </div>
-    
-    <script>
-        fetch('data.json')
-            .then(response => response.json())
-            .then(data => {
-                const courseList = document.getElementById('course-list');
-                data.Courses.forEach(course => {
-                    const row = document.createElement('tr');
-                    row.innerHTML = `
-                        <td>${course["Course Name"]}</td>
-                        <td><a href="course.html?id=${course["Course Id"]}" class="btn btn-info btn-sm">View Details</a></td>
-                    `;
-                    courseList.appendChild(row);
-                });
-            })
-            .catch(error => console.error('Error loading courses:', error));
-    </script>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav aria-label="مسیر صفحه">
+          <ol class="breadcrumb">
+            <li><a href="index.html">خانه</a></li>
+            <li aria-current="page">درس‌ها</li>
+          </ol>
+        </nav>
+        <h1 class="page-title">درس‌ها</h1>
+        <p class="page-sub"><span id="course-total">…</span> درس، هر کدام با جلسه‌های مرتب، ویدیوهای تکمیلی و منابع. برای دیدن جلسه‌ها، یکی از درس‌ها را انتخاب کنید.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="course-grid" id="course-grid" data-slot="main">
+          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+        </div>
+        <noscript><p class="hint">برای دیدن فهرست درس‌ها، جاوااسکریپت مرورگر را فعال کنید.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>با سپاس ویژه از هانی احمدزاده و آیدین نیاپرست.</p>
+      <p>طراحی وب‌سایت: سینا قاسمی‌نژاد</p>
+    </div>
+  </footer>
 </body>
 </html>
