@@ -1,49 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Morteza Alimi</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تماس | دوره جامع بهینه‌سازی ترکیبیاتی</title>
+  <meta name="description" content="اطلاعات تماس دکتر مرتضی علیمی.">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e131a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Vazirmatn-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="bg-light">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Morteza Alimi: Combinatorial Optimization Comprehensive Course</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
-                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
-                    <li class="nav-item"><a class="nav-link" href="notes.html">Lecture Notes</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    
-    <div class="container mt-5">
-        <h1 class="text-center">Contact Information</h1>
-        <div class="card p-4 mt-4">
-            <h2 id="instructor-name">Loading...</h2>
-            <p><strong>Email:</strong> <span id="instructor-email">Loading...</span></p>
-            <p><strong>Institution:</strong> <span id="instructor-institution">Loading...</span></p>
-        </div>
-        <a href="index.html" class="btn btn-secondary mt-4">Back to Home</a>
+<body data-page="contact">
+  <a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect class="bm-bg" width="40" height="40" rx="11"/>
+          <path class="bm-edge" d="M30 16 28 29 11 26"/>
+          <path class="bm-path" d="M11 26 19 12 30 16M19 12l9 17"/>
+          <circle class="bm-node" cx="11" cy="26" r="3"/><circle class="bm-node" cx="19" cy="12" r="3"/>
+          <circle class="bm-node" cx="30" cy="16" r="3"/><circle class="bm-node" cx="28" cy="29" r="3"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">بهینه‌سازی ترکیبیاتی</span>
+          <span class="brand-sub">دکتر مرتضی علیمی</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="منوی اصلی">
+        <a href="courses.html">درس‌ها</a>
+        <a href="notes.html">جزوه‌ها</a>
+        <a href="contact.html" aria-current="page">تماس</a>
+      </nav>
     </div>
-    
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const instructor = {
-                "name": "Morteza Alimi",
-                "email": "morteza.alimi+academic@gmail.com",
-                "institution": "University of Augsburg"
-            };
-            document.getElementById("instructor-name").innerText = instructor.name;
-            document.getElementById("instructor-email").innerText = instructor.email;
-            document.getElementById("instructor-institution").innerText = instructor.institution;
-        });
-    </script>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav aria-label="مسیر صفحه">
+          <ol class="breadcrumb">
+            <li><a href="index.html">خانه</a></li>
+            <li aria-current="page">تماس</li>
+          </ol>
+        </nav>
+        <h1 class="page-title">تماس</h1>
+        <p class="page-sub">اطلاعات تماس مدرس دوره.</p>
+      </div>
+    </div>
+
+    <div class="container contact-wrap">
+      <div class="contact-card">
+        <span class="avatar" aria-hidden="true">
+          <svg class="icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </span>
+        <div>
+          <h2 class="contact-name">دکتر مرتضی علیمی</h2>
+          <p class="contact-latin"><bdi lang="en">Morteza Alimi</bdi></p>
+          <dl class="contact-list">
+            <div>
+              <dt>
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                ایمیل
+              </dt>
+              <dd><a class="ltr" href="mailto:morteza.alimi+academic@gmail.com">morteza.alimi+academic@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>
+                دانشگاه
+              </dt>
+              <dd>دانشگاه آگسبورگ <span class="contact-latin">(<bdi lang="en">University of Augsburg</bdi>)</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>با سپاس ویژه از هانی احمدزاده و آیدین نیاپرست.</p>
+      <p>طراحی وب‌سایت: سینا قاسمی‌نژاد</p>
+    </div>
+  </footer>
 </body>
 </html>
